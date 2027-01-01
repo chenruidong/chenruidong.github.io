@@ -1,6 +1,6 @@
-# ElectroGUI
+# Ruidong Chen
 
-> Personal academic and open-source software website of ElectroGUI (ElectroGUI), Research Scientist at the McGovern Institute for Brain Research, MIT, studying how neural circuits generate flexible behavior from minimal experience and observation.
+> Personal academic and open-source software website of Ruidong Chen (陈睿东), Research Scientist at the McGovern Institute for Brain Research, MIT, studying how neural circuits generate flexible behavior from minimal experience and observation.
 
 Prefer plain Markdown or JSON? Start with [llms-full.txt](https://ruidongchen.com/llms-full.txt) for the complete site in a single Markdown file, or [site.json](https://ruidongchen.com/site.json) for structured data.
 

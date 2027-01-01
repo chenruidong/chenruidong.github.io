@@ -1,4 +1,4 @@
-# ElectroGUI (ElectroGUI)
+# Ruidong Chen (陈睿东)
 
 > Neuroscience of flexible cognition · McGovern Institute for Brain Research, MIT
 

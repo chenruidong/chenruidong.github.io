@@ -243,10 +243,10 @@ def extract_site_data() -> dict:
         tag_node = card.find(lambda n: n.has_class("app-card-tag"))
         summary_node = card.find(lambda n: n.has_class("app-card-summary"))
         img_node = card.find(lambda n: n.tag == "img" and not n.has_class("lang-zh"))
-        name_en = title_link.text("en")
-        name_zh = title_link.text("zh")
+        app_name_en = title_link.text("en")
+        app_name_zh = title_link.text("zh")
         app_entry = {
-            "name": name_en,
+            "name": app_name_en,
             "repo_url": title_link.attrs.get("href", ""),
             "platforms": tag_node.text("en") if tag_node else "",
             "image_url": abs_url(img_node.attrs.get("src", "")) if img_node else "",
@@ -254,8 +254,8 @@ def extract_site_data() -> dict:
             "summary_en": summary_node.text("en") if summary_node else "",
             "summary_zh": summary_node.text("zh") if summary_node else "",
         }
-        if name_zh and name_zh != name_en:
-            app_entry["name_zh"] = name_zh
+        if app_name_zh and app_name_zh != app_name_en:
+            app_entry["name_zh"] = app_name_zh
         apps.append(app_entry)
 
     # CV
@@ -330,6 +330,9 @@ def extract_site_data() -> dict:
                 "description": desc,
                 "url": abs_url(card.attrs.get("href", ""), base_prefix="slides"),
             })
+
+    assert name_en == "Ruidong Chen", f"Unexpected person name: {name_en!r}"
+    assert name_zh == "陈睿东", f"Unexpected Chinese person name: {name_zh!r}"
 
     return {
         "site_url": SITE_URL,
