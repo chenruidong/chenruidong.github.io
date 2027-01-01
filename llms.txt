@@ -1,0 +1,49 @@
+# ElectroGUI
+
+> Personal academic and open-source software website of ElectroGUI (ElectroGUI), Research Scientist at the McGovern Institute for Brain Research, MIT, studying how neural circuits generate flexible behavior from minimal experience and observation.
+
+Prefer plain Markdown or JSON? Start with [llms-full.txt](https://ruidongchen.com/llms-full.txt) for the complete site in a single Markdown file, or [site.json](https://ruidongchen.com/site.json) for structured data.
+
+## Core Pages (Markdown)
+
+- [Overview](https://ruidongchen.com/index.md): Biography, research vision, affiliation, and contact links
+- [Research](https://ruidongchen.com/research.md): Research areas (experience & observation in cingulate cortex, song learning & intrinsic motivation, multiple motivational drives) with paper PDFs
+- [News](https://ruidongchen.com/news.md): Recent conferences, talks, publications, interviews, and podcast updates
+- [Open-Source Apps (GitHub)](https://ruidongchen.com/github.md): Showcase of 8 open-source apps with previews and one-sentence summaries
+- [Curriculum Vitae](https://ruidongchen.com/cv.md): Education, full publication list, research experience, talks, posters, honors, and service
+
+## Complete & Structured Exports
+
+- [Complete Site (Markdown)](https://ruidongchen.com/llms-full.txt): Full site content concatenated into one clean Markdown document
+- [Structured Site Data (JSON)](https://ruidongchen.com/site.json): Machine-readable JSON of profile, research, news, apps, CV, slides, and links
+- [Curriculum Vitae (PDF)](https://ruidongchen.com/downloads/Chen%20CV%202026.pdf): Downloadable 2026 CV PDF
+
+## Open-Source Apps
+
+- [Two Of Coins Studio](https://github.com/chenruidong/two-of-coins-studio): A local-first podcast editor for macOS and iPadOS that transcribes, removes filler words, and aligns multi-track recordings offline—eliminating slow cloud uploads and pricey subscription editors.
+- [Phantastic](https://github.com/chenruidong/phantastic-reader): An illustrated book reader that paints visual passages from eye level and above alongside character pages and maps—helping readers with aphantasia picture scenes that text alone leaves blank.
+- [Liv](https://github.com/chenruidong/liv): A local-first browser slide editor with built-in Agent Mode that exports self-contained offline HTML decks—solving the friction of keeping code-generated figures, live demos, and slides in sync.
+- [ptr (Phone To Remote)](https://github.com/chenruidong/ptr): Turns any smartphone into a touch laser pointer, speaker-notes remote, and live audience poll hub for HTML slides—ending podium dongle hassles and one-way talks.
+- [WatchRecorder](https://github.com/chenruidong/watch-recorder): A zero-cloud Apple Watch conversation recorder with tiered on-device transcription across Watch, iPhone, and Mac—capturing spoken ideas privately without draining battery or sending audio to cloud servers.
+- [ios-tools](https://github.com/chenruidong/ios-tools): A zero-dependency suite of five single-purpose personal Swift apps—Dashboard, Jiaobei, MacViewer, Notepad, and Photo Reviewer—built to replace bloated general-purpose utilities for everyday phone workflows.
+- [apps-dashboard](https://github.com/chenruidong/apps_dashboard_public): An owner-only status page listing every local web app a Mac serves over Tailscale with live health checks, LaunchAgent info, and git state—solving the headache of remembering ports and checking what is running.
+- [ElectroGUI](https://github.com/chenruidong/electrogui): An interactive raster, PSTH, and neural population (PCA/ICA/FA/TDR) explorer for NWB electrophysiology sessions—eliminating slow, throwaway plotting scripts during neural data exploration.
+
+## Selected Publications (PDF)
+
+- [Evidence accumulation from experience and observation in the cingulate cortex](https://ruidongchen.com/assets/papers/chen_nature_2026.pdf): Nature / 2026
+- [Actor-critic reinforcement learning in the songbird](https://ruidongchen.com/assets/papers/chen_current_opinion_in_neurobiology_2020.pdf): Current Opinion in Neurobiology / 2020
+- [Songbird Ventral Pallidum Sends Diverse Performance Error Signals to Dopaminergic Midbrain](https://ruidongchen.com/assets/papers/chen_neuron_2019.pdf): Neuron / 2019
+- [Dopamine neurons encode performance error in singing birds](https://ruidongchen.com/assets/papers/gadagkar_science_2016.pdf): Science / 2016
+- [Movement signaling in ventral pallidum and dopaminergic midbrain is gated by behavioral state in singing birds](https://ruidongchen.com/assets/papers/chen_journal_of_neurophysiology_2021.pdf): Journal of Neurophysiology / 2021
+- [Place preference and vocal learning rely on distinct reinforcers in songbirds](https://ruidongchen.com/assets/papers/murdoch_scientific_reports_2018.pdf): Scientific Reports / 2018
+
+## Slides
+
+- [Making slides and presentations with AI](https://ruidongchen.com/slides/making-slides-with-ai.html): Interactive deck exported in public mode.
+
+## Optional
+
+- [GitHub Profile](https://github.com/chenruidong/): All public repositories
+- [Homebrew Tap](https://github.com/chenruidong/homebrew-tap): Homebrew formulas and casks for Ruidong's apps
+- [Sitemap](https://ruidongchen.com/sitemap.xml): XML sitemap of pages, Markdown exports, and PDFs

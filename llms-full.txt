@@ -1,0 +1,244 @@
+# ElectroGUI (ElectroGUI) — Complete Site Content
+
+> Neuroscience of flexible cognition · McGovern Institute for Brain Research, MIT
+
+Canonical URL: https://ruidongchen.com/
+Index: https://ruidongchen.com/llms.txt | JSON: https://ruidongchen.com/site.json
+
+---
+
+## About
+
+Primates like humans and monkeys adapt to new situations quickly. The secret is learning generalizable rules from a small number of samples. A monkey can learn to rinse gritty sweet potato by observing another individual. A person can learn to play a new game in a few tries, unlike AI programs. How does the brain implement this cognitive flexibility? We still lack a mechanistic account. My long-term vision is to explain how neural circuits generate flexible behavior by observing, manipulating, and recreating computational elements in the primate brain.
+
+- **Affiliation**: McGovern Institute for Brain Research, MIT
+- **Email**: ruidong at mit dot edu
+- **Photo**: https://ruidongchen.com/assets/images/profile/ruidong.jpg
+
+---
+
+# Research — Ruidong Chen
+
+> Neuroscience of flexible cognition. Primates like humans and monkeys adapt to new situations quickly. The secret is learning generalizable rules from a small number of samples. A monkey can learn to rinse gritty sweet potato by observing another individual. A person can learn to play a new game in a few tries, unlike AI programs. How does the brain implement this cognitive flexibility? We still lack a mechanistic account. My long-term vision is to explain how neural circuits generate flexible behavior by observing, manipulating, and recreating computational elements in the primate brain.
+
+Web view: https://ruidongchen.com/#research-observation | Site index: https://ruidongchen.com/llms.txt
+
+## 01. Experience and observation
+
+### Evidence integration between self-experience and observation in the cingulate cortex
+
+We asked how observational learning interacts with evidence accumulation in the primate brain. In a two-player task, subjects alternated between acting and observing while both accumulated evidence. Behavior in humans and monkeys revealed a reliable asymmetry: observation is less effective than direct experience even when visual information and motivational state is matched.
+
+Electrophysiology in anterior cingulate cortex showed that experienced and observed evidence are both encoded and projected onto a shared belief axis, with a biased alignment toward self-experience. Population geometry and recurrent neural network modeling suggest this bias emerges from computations within ACC dynamics, providing a mechanistic account of why learning from others is systematically discounted.
+
+**Selected papers**
+- [Evidence accumulation from experience and observation in the cingulate cortex](https://ruidongchen.com/assets/papers/chen_nature_2026.pdf) (Nature / 2026)
+
+**Related links**
+- [News article](https://mcgovern.mit.edu/2026/01/07/learning-from-each-other/)
+- [Chinese summary](https://zhuanlan.zhihu.com/p/1992203318399898641)
+
+## 02. Song learning and motivation
+
+### Reinforcement learning by intrinsic motivation
+
+Reinforcement learning is one of the most successful algorithmic frameworks discovered in neuroscience. Animals refine action policies through trial and error to maximize reward. But what counts as reward? Is it limited to direct rewards like food and water? In a series of behavioral and neurophysiological experiments in zebra finches, we examined how dopaminergic prediction-error signals support song learning. We found that dopamine neurons encode performance prediction error during singing, and that ventral pallidum is a critical source of these signals.
+
+These findings motivated an actor-critic framework for song learning that links multiple brain regions into a circuit-level account of how intrinsic performance errors drive learning.
+
+**Selected papers**
+- [Actor-critic reinforcement learning in the songbird](https://ruidongchen.com/assets/papers/chen_current_opinion_in_neurobiology_2020.pdf) (Current Opinion in Neurobiology / 2020)
+- [Songbird Ventral Pallidum Sends Diverse Performance Error Signals to Dopaminergic Midbrain](https://ruidongchen.com/assets/papers/chen_neuron_2019.pdf) (Neuron / 2019)
+- [Dopamine neurons encode performance error in singing birds](https://ruidongchen.com/assets/papers/gadagkar_science_2016.pdf) (Science / 2016)
+
+**Related links**
+- [Chinese summary](https://zhuanlan.zhihu.com/p/22464286)
+
+## 03. Multiple motivational drives
+
+### Organization of behavior modules with distinct motivational drives
+
+Biological systems orchestrate multiple goals, such as performing a motor skill and staying close to the flock. How are specialized behavioral modules organized? In zebra finches, singing and locomotion can be studied together, making it possible to compare the motivational drive of distinct behaviors. Our experiments showed that the same broadband noise stimulus can negatively reinforce vocal variants while positively reinforce locomotion, showing multiple intrinsic motivations at work, appropriately routed to distinct behavioral output modules.
+
+Neural analyses from ventral pallidum and dopaminergic midbrain further showed that timing signals can switch between song and movement on sub-second timescales. This supports a view of basal ganglia and midbrain circuits as flexibly gated across behavioral contexts rather than fixed to one function.
+
+**Selected papers**
+- [Movement signaling in ventral pallidum and dopaminergic midbrain is gated by behavioral state in singing birds](https://ruidongchen.com/assets/papers/chen_journal_of_neurophysiology_2021.pdf) (Journal of Neurophysiology / 2021)
+- [Place preference and vocal learning rely on distinct reinforcers in songbirds](https://ruidongchen.com/assets/papers/murdoch_scientific_reports_2018.pdf) (Scientific Reports / 2018)
+
+**Related links**
+- [Chinese summary](https://zhuanlan.zhihu.com/p/2044153606782326271)
+
+---
+
+# News — Ruidong Chen
+
+Web view: https://ruidongchen.com/#news | Site index: https://ruidongchen.com/llms.txt
+
+- **2026-07-18**: I co-chaired the Neurobiology of Cognition GRS. — [Conference page](https://www.grc.org/neurobiology-of-cognition-grs-conference/2026)
+- **2026-06-06**: I gave a talk at Neurochat 2026. — [Event page](https://neurochat-org.github.io/2026/)
+- **2026-02-28**: I was interviewed by ScienceNet.cn. — [Read the interview](https://news.sciencenet.cn/htmlnews/2026/2/560639.shtm)
+- **2026-01-31**: Online seminar hosted by iBrain. — [Watch on YouTube](https://www.youtube.com/watch?v=y4RyTX0tq8s) · [Watch on Bilibili](https://www.bilibili.com/video/BV1ftFhzeEVP/?spm_id_from=333.1387.collection.video_card.click)
+- **2026-01-07**: My first postdoc paper is published in Nature. — [Read the paper](https://www.nature.com/articles/s41586-025-09885-0) · [Read more](https://ruidongchen.com/#research-observation)
+- **2025-05-04**: I started a new podcast with Sophon: Two of Coins. — [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099)
+
+---
+
+# Open-Source Apps (GitHub) — Ruidong Chen
+
+> Local-first open-source apps built for research, writing, presentations, and everyday workflows.
+
+- GitHub profile: https://github.com/chenruidong/
+- Homebrew tap: https://github.com/chenruidong/homebrew-tap
+- Web view: https://ruidongchen.com/#github
+
+## [Two Of Coins Studio](https://github.com/chenruidong/two-of-coins-studio)
+
+- **Platforms**: macOS · iPadOS
+- **Repository**: https://github.com/chenruidong/two-of-coins-studio
+- **Preview image**: https://ruidongchen.com/assets/images/apps/two-of-coins-studio.gif
+- **What it does & problem solved**: A local-first podcast editor for macOS and iPadOS that transcribes, removes filler words, and aligns multi-track recordings offline—eliminating slow cloud uploads and pricey subscription editors.
+
+## [Phantastic](https://github.com/chenruidong/phantastic-reader)
+
+- **Platforms**: macOS · iOS
+- **Repository**: https://github.com/chenruidong/phantastic-reader
+- **Preview image**: https://ruidongchen.com/assets/images/apps/phantastic.png
+- **What it does & problem solved**: An illustrated book reader that paints visual passages from eye level and above alongside character pages and maps—helping readers with aphantasia picture scenes that text alone leaves blank.
+
+## [Liv](https://github.com/chenruidong/liv)
+
+- **Platforms**: macOS · Linux · Web
+- **Repository**: https://github.com/chenruidong/liv
+- **Preview image**: https://ruidongchen.com/assets/images/apps/liv.png
+- **What it does & problem solved**: A local-first browser slide editor with built-in Agent Mode that exports self-contained offline HTML decks—solving the friction of keeping code-generated figures, live demos, and slides in sync.
+
+## [ptr (Phone To Remote)](https://github.com/chenruidong/ptr)
+
+- **Platforms**: Web · iOS · Android
+- **Repository**: https://github.com/chenruidong/ptr
+- **Preview image**: https://ruidongchen.com/assets/images/apps/ptr.png
+- **What it does & problem solved**: Turns any smartphone into a touch laser pointer, speaker-notes remote, and live audience poll hub for HTML slides—ending podium dongle hassles and one-way talks.
+
+## [WatchRecorder](https://github.com/chenruidong/watch-recorder)
+
+- **Platforms**: watchOS · iOS · macOS
+- **Repository**: https://github.com/chenruidong/watch-recorder
+- **Preview image**: https://ruidongchen.com/assets/images/apps/watch-recorder.png
+- **What it does & problem solved**: A zero-cloud Apple Watch conversation recorder with tiered on-device transcription across Watch, iPhone, and Mac—capturing spoken ideas privately without draining battery or sending audio to cloud servers.
+
+## [ios-tools](https://github.com/chenruidong/ios-tools)
+
+- **Platforms**: iOS · iPadOS · macOS
+- **Repository**: https://github.com/chenruidong/ios-tools
+- **Preview image**: https://ruidongchen.com/assets/images/apps/ios-tools.png
+- **What it does & problem solved**: A zero-dependency suite of five single-purpose personal Swift apps—Dashboard, Jiaobei, MacViewer, Notepad, and Photo Reviewer—built to replace bloated general-purpose utilities for everyday phone workflows.
+
+## [apps-dashboard](https://github.com/chenruidong/apps_dashboard_public)
+
+- **Platforms**: macOS · Tailscale
+- **Repository**: https://github.com/chenruidong/apps_dashboard_public
+- **Preview image**: https://ruidongchen.com/assets/images/apps/apps-dashboard.png
+- **What it does & problem solved**: An owner-only status page listing every local web app a Mac serves over Tailscale with live health checks, LaunchAgent info, and git state—solving the headache of remembering ports and checking what is running.
+
+## [ElectroGUI](https://github.com/chenruidong/electrogui)
+
+- **Platforms**: Python · Web
+- **Repository**: https://github.com/chenruidong/electrogui
+- **Preview image**: https://ruidongchen.com/assets/images/apps/electrogui.png
+- **What it does & problem solved**: An interactive raster, PSTH, and neural population (PCA/ICA/FA/TDR) explorer for NWB electrophysiology sessions—eliminating slow, throwaway plotting scripts during neural data exploration.
+
+---
+
+# Curriculum Vitae — Ruidong Chen
+
+- **PDF**: https://ruidongchen.com/downloads/Chen%20CV%202026.pdf
+- **Affiliation**: McGovern Institute for Brain Research, MIT
+- **Address**: 43 Vassar St., 6041, Cambridge MA 02139
+- **Email**: chenruidong9 at gmail dot com
+- **Web view**: https://ruidongchen.com/#cv
+
+## Education
+
+- **2020** — Ph.D., Neurobiology and Behavior. Cornell University, Ithaca, NY
+- **2014** — B.E., Computer Science. The University of Hong Kong, Hong Kong
+
+## Publications
+
+- [Evidence accumulation from experience and observation in the cingulate cortex](https://ruidongchen.com/assets/papers/chen_nature_2026.pdf). Chen, R., Radkani, S., Valluru, N., Yoo, S.B.M., Jazayeri, M. Nature (2026).
+- [The songbird lateral habenula projects to dopaminergic midbrain and is important for normal vocal development](https://ruidongchen.com/assets/papers/roeser_elife_2023.pdf). Roeser, A.C., Teoh, H.K., Chen, R., & Goldberg, J. H. eLife (2023).
+- [Movement signaling in ventral pallidum and dopaminergic midbrain is gated by behavioral state in singing birds](https://ruidongchen.com/assets/papers/chen_journal_of_neurophysiology_2021.pdf). Chen, R., Gadagkar, V., Roeser, A. C., Puzerey, P. A., & Goldberg, J. H. Journal of Neurophysiology (2021).
+- [Actor-critic reinforcement learning in the songbird](https://ruidongchen.com/assets/papers/chen_current_opinion_in_neurobiology_2020.pdf). Chen, R., & Goldberg, J. H. Current Opinion in Neurobiology (2020).
+- [Songbird Ventral Pallidum Sends Diverse Performance Error Signals to Dopaminergic Midbrain](https://ruidongchen.com/assets/papers/chen_neuron_2019.pdf). Chen, R., Puzerey, P., Roeser, A., Riccelli, T., Podury, A., Maher, K., Farhang, A., & Goldberg, J. Neuron (2019).
+- A Stable Neural Code for Birdsong. Chen, R., Bollu, T., & Goldberg, J. Neuron (2018).
+- [Place preference and vocal learning rely on distinct reinforcers in songbirds](https://ruidongchen.com/assets/papers/murdoch_scientific_reports_2018.pdf). Murdoch, D., Chen, R., & Goldberg, J. Scientific Reports (2018).
+- [Dopamine Neurons Encode Performance Error in Singing Birds](https://ruidongchen.com/assets/papers/gadagkar_science_2016.pdf). Gadagkar, V., Puzerey, P., Chen, R., Baird-Daniel, E., Farhang, A., & Goldberg, J. Science (2016).
+
+## Research Experience
+
+- **2024** — Research Scientist. Laboratory of Mehrdad Jazayeri, MIT
+- **2020** — Postdoctoral Fellow. Laboratory of Mehrdad Jazayeri, MIT
+- **2019** — Grass Fellow. Marine Biological Laboratory
+- **2014** — Ph.D. student. Laboratory of Jesse Goldberg, Cornell University
+- **2015** — Rotation student. Laboratory of Melissa Warden, Cornell University
+- **2013** — Research assistant. Laboratory of Mark Nelson, University of Illinois
+
+## Presentations
+
+### Talks
+
+- **2024** — Evidence integration from experience and observation in the cingulate cortex. Simian Collective trainee talk. Gordon Research Seminar on Neurobiology of Cognition.
+- **2023** — Observational learning in the macaque brain. SCSB Lunch Series.
+- **2018** — Songbird ventral basal ganglia sends performance error signals to dopaminergic midbrain. Bird Song and Animal Communication.
+  - The songbird ventral basal ganglia sends performance error signals to vocal motor cortex and dopaminergic midbrain. Kavli Institute for Systems Neuroscience, NTNU.
+  - Ventral basal ganglia sends performance error signals to VTA in singing birds. Computational Neuroscience of Prediction.
+  - The songbird ventral basal ganglia sends performance error signals to vocal motor cortex and dopaminergic midbrain. European Birdsong Meeting.
+- **2017** — Basal forebrain sends performance error signals to VTA in singing birds. Junior Scientist Workshop, Janelia Research Campus.
+
+### Posters
+
+- **2023** — Multi-agent evidence accumulation in the anterior cingulate cortex of monkeys. Society for Neuroscience.
+- **2022** — A paradigm for one-shot learning from experience and observation in non-human primates. Society for Neuroscience.
+- **2019** — Movement related activity in ventral pallidum and dopaminergic midbrain is gated by behavioral state. Society for Neuroscience.
+- **2018** — The songbird ventral basal ganglia sends performance error signals to vocal motor cortex and dopaminergic midbrain. Cold Spring Harbor Symposium on Quantitative Biology.
+  - Ventral basal ganglia sends performance error signals to VTA in singing birds. COSYNE.
+- **2017** — Songbirds implement multiobjective reinforcement learning with action-specific cost functions. Society for Neuroscience.
+  - The ventral basal ganglia sends performance error signals to VTA in singing birds. Society for Neuroscience.
+
+## Teaching Experience
+
+- **2016** — Teaching Assistant, Introduction to Neurobiology. Cornell University
+
+## Honors and Awards
+
+- **2023** — Simons Postdoctoral Fellowship
+- **2021** — J. Douglas Tan Postdoctoral Fellowship
+- **2018** — T&C Chen Fellowship stipend. FENS, IBRO-PERC and The Brain Prize stipend.
+- **2014** — University Fellowship. Cornell University
+
+## Professional Activity
+
+- **2026** — Co-chair. Gordon Research Seminar on Neurobiology of Cognition.
+- **2023-present** — Chair. MIT BCS Postdoc Association Science Committee.
+- **2014-present** — Member. Society for Neuroscience.
+- **Ad-hoc reviewer** — Science Advances, Neural Networks, Current Biology, COSYNE, PLOS Computational Biology, Nature Communications.
+
+---
+
+# Slides
+
+- [Making slides and presentations with AI](https://ruidongchen.com/slides/making-slides-with-ai.html) (BOOST Workshop): Interactive deck exported in public mode.
+
+---
+
+# Profile & Social Links
+
+- **Email**: ruidong at mit dot edu
+- **GitHub**: https://github.com/chenruidong/
+- **X**: https://x.com/ruidongchen
+- **Bluesky**: https://bsky.app/profile/ruidong.bsky.social
+- **LinkedIn**: https://www.linkedin.com/in/ruidong-chen-b5174733/
+- **Zhihu**: https://www.zhihu.com/people/mon1st
+- **Xiaoyuzhou**: https://www.xiaoyuzhoufm.com/podcast/6817c030601614cb6bbd0d6a
+- **Apple Podcasts**: https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099
+- **RSS**: https://feed.xyzfm.space/f8hkmwvejlj8

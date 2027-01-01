@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+  Agent-friendly endpoints for https://ruidongchen.com/:
+  - Concise site index (Markdown): https://ruidongchen.com/llms.txt
+  - Complete site content (Markdown): https://ruidongchen.com/llms-full.txt
+  - Structured site data (JSON): https://ruidongchen.com/site.json
+  - Per-section Markdown: /index.md, /research.md, /news.md, /github.md, /cv.md
+-->
 <html lang="en" data-lang="en" data-view="home">
   <head>
     <meta charset="utf-8">
@@ -8,7 +15,177 @@
       name="description"
       content="Ruidong Chen studies how neural circuits generate flexible behavior from minimal experience and observation."
     >
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ruidongchen.com/">
+    <link rel="alternate" type="text/markdown" href="https://ruidongchen.com/llms.txt" title="LLM-friendly site index">
+    <link rel="alternate" type="text/markdown" href="https://ruidongchen.com/llms-full.txt" title="Complete site content in Markdown">
+    <link rel="alternate" type="text/markdown" href="https://ruidongchen.com/index.md" title="Homepage in Markdown">
+    <link rel="alternate" type="application/json" href="https://ruidongchen.com/site.json" title="Structured site content in JSON">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ruidong Chen">
+    <meta property="og:description" content="Ruidong Chen studies how neural circuits generate flexible behavior from minimal experience and observation.">
+    <meta property="og:url" content="https://ruidongchen.com/">
+    <meta property="og:image" content="https://ruidongchen.com/assets/images/profile/ruidong.jpg">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="styles.css">
+    <noscript>
+      <style>
+        .view-panel,
+        .research-detail-panel {
+          display: block !important;
+        }
+        .research-detail-panel {
+          margin-top: 2rem;
+        }
+        .lang-toggle {
+          display: none;
+        }
+      </style>
+    </noscript>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ruidongchen.com/#website",
+            "url": "https://ruidongchen.com/",
+            "name": "Ruidong Chen",
+            "description": "Ruidong Chen studies how neural circuits generate flexible behavior from minimal experience and observation.",
+            "inLanguage": ["en", "zh-Hans"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ruidongchen.com/#person",
+            "name": "Ruidong Chen",
+            "alternateName": "陈睿东",
+            "url": "https://ruidongchen.com/",
+            "image": "https://ruidongchen.com/assets/images/profile/ruidong.jpg",
+            "jobTitle": "Research Scientist",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "McGovern Institute for Brain Research, MIT",
+              "url": "https://mcgovern.mit.edu/"
+            },
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Cornell University"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "The University of Hong Kong"
+              }
+            ],
+            "knowsAbout": [
+              "Neuroscience of flexible cognition",
+              "Observational learning",
+              "Anterior cingulate cortex",
+              "Reinforcement learning",
+              "Systems neuroscience",
+              "Open-source scientific and productivity software"
+            ],
+            "sameAs": [
+              "https://github.com/chenruidong/",
+              "https://x.com/ruidongchen",
+              "https://bsky.app/profile/ruidong.bsky.social",
+              "https://www.linkedin.com/in/ruidong-chen-b5174733/",
+              "https://www.zhihu.com/people/mon1st",
+              "https://www.xiaoyuzhoufm.com/podcast/6817c030601614cb6bbd0d6a",
+              "https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099"
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://ruidongchen.com/#open-source-apps",
+            "name": "Open-Source Apps by Ruidong Chen",
+            "itemListElement": [
+              {
+                "@type": "SoftwareApplication",
+                "position": 1,
+                "name": "Two Of Coins Studio",
+                "alternateName": "两块钱编辑室",
+                "url": "https://github.com/chenruidong/two-of-coins-studio",
+                "operatingSystem": "macOS, iPadOS",
+                "applicationCategory": "MultimediaApplication",
+                "description": "A local-first podcast editor for macOS and iPadOS that transcribes, removes filler words, and aligns multi-track recordings offline—eliminating slow cloud uploads and pricey subscription editors.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 2,
+                "name": "Phantastic",
+                "url": "https://github.com/chenruidong/phantastic-reader",
+                "operatingSystem": "macOS, iOS",
+                "applicationCategory": "LifestyleApplication",
+                "description": "An illustrated book reader that paints visual passages from eye level and above alongside character pages and maps—helping readers with aphantasia picture scenes that text alone leaves blank.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 3,
+                "name": "Liv",
+                "url": "https://github.com/chenruidong/liv",
+                "operatingSystem": "macOS, Linux",
+                "applicationCategory": "BusinessApplication",
+                "description": "A local-first browser slide editor with built-in Agent Mode that exports self-contained offline HTML decks—solving the friction of keeping code-generated figures, live demos, and slides in sync.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 4,
+                "name": "ptr (Phone To Remote)",
+                "url": "https://github.com/chenruidong/ptr",
+                "operatingSystem": "Web, iOS, Android",
+                "applicationCategory": "UtilitiesApplication",
+                "description": "Turns any smartphone into a touch laser pointer, speaker-notes remote, and live audience poll hub for HTML slides—ending podium dongle hassles and one-way talks.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 5,
+                "name": "WatchRecorder",
+                "url": "https://github.com/chenruidong/watch-recorder",
+                "operatingSystem": "watchOS, iOS, macOS",
+                "applicationCategory": "ProductivityApplication",
+                "description": "A zero-cloud Apple Watch conversation recorder with tiered on-device transcription across Watch, iPhone, and Mac—capturing spoken ideas privately without draining battery or sending audio to cloud servers.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 6,
+                "name": "ios-tools",
+                "url": "https://github.com/chenruidong/ios-tools",
+                "operatingSystem": "iOS, iPadOS, macOS",
+                "applicationCategory": "UtilitiesApplication",
+                "description": "A zero-dependency suite of five single-purpose personal Swift apps—Dashboard, Jiaobei, MacViewer, Notepad, and Photo Reviewer—built to replace bloated general-purpose utilities for everyday phone workflows.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 7,
+                "name": "apps-dashboard",
+                "url": "https://github.com/chenruidong/apps_dashboard_public",
+                "operatingSystem": "macOS",
+                "applicationCategory": "DeveloperApplication",
+                "description": "An owner-only status page listing every local web app a Mac serves over Tailscale with live health checks, LaunchAgent info, and git state—solving the headache of remembering ports and checking what is running.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 8,
+                "name": "ElectroGUI",
+                "url": "https://github.com/chenruidong/electrogui",
+                "operatingSystem": "Web, macOS, Linux",
+                "applicationCategory": "ScienceApplication",
+                "description": "An interactive raster, PSTH, and neural population (PCA/ICA/FA/TDR) explorer for NWB electrophysiology sessions—eliminating slow, throwaway plotting scripts during neural data exploration.",
+                "author": { "@id": "https://ruidongchen.com/#person" }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div class="page-shell">
@@ -31,6 +208,10 @@
               <span class="lang-en">News</span>
               <span class="lang-zh">动态</span>
             </a>
+            <a href="#github" data-route="github" data-nav-key="github">
+              <span class="lang-en">GitHub</span>
+              <span class="lang-zh">GitHub</span>
+            </a>
             <a href="#cv" data-route="cv" data-nav-key="cv">
               <span class="lang-en">CV</span>
               <span class="lang-zh">履历</span>
@@ -40,35 +221,6 @@
               <span class="lang-zh">演讲</span>
             </a>
           </nav>
-          <div class="header-links" aria-label="Profile and social links">
-            <span class="social-link social-link--core" aria-label="Email" title="ruidong at mit dot edu">
-              <img class="social-icon" src="assets/icons/links/email.svg" alt="" width="64" height="64" decoding="async">
-            </span>
-            <a class="social-link" href="https://github.com/chenruidong/" aria-label="GitHub" title="GitHub">
-              <img class="social-icon" src="assets/icons/links/github.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link social-link--core" href="https://x.com/ruidongchen" aria-label="X" title="X">
-              <img class="social-icon" src="assets/icons/links/x.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://bsky.app/profile/ruidong.bsky.social" aria-label="Bluesky" title="Bluesky">
-              <img class="social-icon" src="assets/icons/links/bsky.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://www.linkedin.com/in/ruidong-chen-b5174733/" aria-label="LinkedIn" title="LinkedIn">
-              <img class="social-icon" src="assets/icons/links/linkedin.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://www.zhihu.com/people/mon1st" aria-label="Zhihu" title="Zhihu">
-              <img class="social-icon" src="assets/icons/links/zhihu_matched.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://www.xiaoyuzhoufm.com/podcast/6817c030601614cb6bbd0d6a" aria-label="Xiaoyuzhou" title="Xiaoyuzhou">
-              <img class="social-icon" src="assets/icons/links/xiaoyuzhou.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099" aria-label="Apple Podcasts" title="Apple Podcasts">
-              <img class="social-icon" src="assets/icons/links/apple podcast.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-            <a class="social-link" href="https://feed.xyzfm.space/f8hkmwvejlj8" aria-label="RSS" title="RSS">
-              <img class="social-icon" src="assets/icons/links/rss.svg" alt="" width="64" height="64" decoding="async">
-            </a>
-          </div>
           <div class="lang-toggle" role="group" aria-label="Language">
             <button class="lang-button" type="button" data-lang-toggle="zh">中</button>
             <button class="lang-button" type="button" data-lang-toggle="en">EN</button>
@@ -594,6 +746,243 @@
           </section>
         </div>
 
+        <div class="view-panel" data-view="github" aria-hidden="true">
+          <section class="section github-hub" id="github">
+            <div class="section-heading">
+              <p class="section-kicker">
+                <span class="lang-en">GitHub</span>
+                <span class="lang-zh">GitHub</span>
+              </p>
+              <h2>
+                <span class="lang-en">Open-source apps</span>
+                <span class="lang-zh">开源应用</span>
+              </h2>
+              <div class="github-intro-row">
+                <p class="section-intro">
+                  <span class="lang-en">Local-first open-source apps I build for research, writing, presentations, and everyday workflows.</span>
+                  <span class="lang-zh">我为科研、阅读、演讲与日常工作流打造的本地优先开源工具。</span>
+                </p>
+                <div class="github-profile-links">
+                  <a class="support-link" href="https://github.com/chenruidong/" target="_blank" rel="noopener">
+                    <span class="lang-en">All repositories ↗</span>
+                    <span class="lang-zh">全部仓库 ↗</span>
+                  </a>
+                  <a class="support-link" href="https://github.com/chenruidong/homebrew-tap" target="_blank" rel="noopener">
+                    <span class="lang-en">Homebrew tap ↗</span>
+                    <span class="lang-zh">Homebrew 安装源 ↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-showcase-grid">
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/two-of-coins-studio">
+                <a class="app-card-media" href="https://github.com/chenruidong/two-of-coins-studio" target="_blank" rel="noopener">
+                  <img
+                    class="lang-en"
+                    src="assets/images/apps/two-of-coins-studio.gif"
+                    alt="Two Of Coins Studio demo showing multi-speaker podcast timeline sync and filler-word removal"
+                    width="1344"
+                    height="840"
+                    decoding="async"
+                  >
+                  <img
+                    class="lang-zh"
+                    src="assets/images/apps/two-of-coins-studio-zh.gif"
+                    alt="两块钱编辑室演示：多说话人播客时间轴对齐与语气词清理"
+                    width="1344"
+                    height="840"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/two-of-coins-studio" target="_blank" rel="noopener">
+                        <span class="lang-en">Two Of Coins Studio</span>
+                        <span class="lang-zh">两块钱编辑室</span>
+                      </a>
+                    </h3>
+                    <span class="app-card-tag">macOS · iPadOS</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">A local-first podcast editor for macOS and iPadOS that transcribes, removes filler words, and aligns multi-track recordings offline—eliminating slow cloud uploads and pricey subscription editors.</span>
+                    <span class="lang-zh">面向 macOS 与 iPadOS 的本地播客编辑器，可离线完成转写、语气词清理与多轨对齐，省去缓慢的云端上传与昂贵的订阅制工具。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/phantastic-reader">
+                <a class="app-card-media" href="https://github.com/chenruidong/phantastic-reader" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/phantastic.png"
+                    alt="Phantastic book reader displaying a Wizard of Oz poppy-field passage beside an illustrated scene"
+                    width="1240"
+                    height="742"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/phantastic-reader" target="_blank" rel="noopener">Phantastic</a>
+                    </h3>
+                    <span class="app-card-tag">macOS · iOS</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">An illustrated book reader that paints visual passages from eye level and above alongside character pages and maps—helping readers with aphantasia picture scenes that text alone leaves blank.</span>
+                    <span class="lang-zh">为心盲症读者打造的插图电子书阅读器，在正文旁实时绘制平视与俯视场景、人物志与地图，帮助难以在脑中成像的读者直观“看见”文字所描绘的画面。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/liv">
+                <a class="app-card-media" href="https://github.com/chenruidong/liv" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/liv.png"
+                    alt="Liv interactive HTML slide editor with built-in Agent Mode making live edits to a scientific plot slide"
+                    width="1600"
+                    height="859"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/liv" target="_blank" rel="noopener">Liv</a>
+                    </h3>
+                    <span class="app-card-tag">macOS · Linux · Web</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">A local-first browser slide editor with built-in Agent Mode that exports self-contained offline HTML decks—solving the friction of keeping code-generated figures, live demos, and slides in sync.</span>
+                    <span class="lang-zh">内置 Agent 模式的本地浏览器幻灯片编辑器，可导出单文件离线 HTML 演示文稿，解决代码生成图表、交互演示与幻灯片难以同步维护的痛点。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/ptr">
+                <a class="app-card-media" href="https://github.com/chenruidong/ptr" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/ptr.png"
+                    alt="ptr smartphone presenter laser remote alongside the live audience multiple-choice poll interface"
+                    width="1280"
+                    height="800"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/ptr" target="_blank" rel="noopener">ptr (Phone To Remote)</a>
+                    </h3>
+                    <span class="app-card-tag">Web · iOS · Android</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">Turns any smartphone into a touch laser pointer, speaker-notes remote, and live audience poll hub for HTML slides—ending podium dongle hassles and one-way talks.</span>
+                    <span class="lang-zh">将任意智能手机变成 HTML 幻灯片的触控激光笔、演讲备注遥控器与观众实时互动中心，摆脱讲台翻页器兼容烦恼与单向演讲的局限。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/watch-recorder">
+                <a class="app-card-media" href="https://github.com/chenruidong/watch-recorder" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/watch-recorder.png"
+                    alt="WatchRecorder app icon and zero-cloud Apple Watch to iPhone to Mac on-device transcription pipeline"
+                    width="1280"
+                    height="800"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/watch-recorder" target="_blank" rel="noopener">WatchRecorder</a>
+                    </h3>
+                    <span class="app-card-tag">watchOS · iOS · macOS</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">A zero-cloud Apple Watch conversation recorder with tiered on-device transcription across Watch, iPhone, and Mac—capturing spoken ideas privately without draining battery or sending audio to cloud servers.</span>
+                    <span class="lang-zh">零云端 Apple Watch 对话录音工具，支持 Watch → iPhone → Mac 分级本地转写，在不耗尽电量、不上传云端的前提下私密留存灵感与对话。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/ios-tools">
+                <a class="app-card-media" href="https://github.com/chenruidong/ios-tools" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/ios-tools.png"
+                    alt="App icons for the five single-purpose Swift apps in ios-tools: Dashboard, Jiaobei, MacViewer, Notepad, and Photo Reviewer"
+                    width="1280"
+                    height="800"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/ios-tools" target="_blank" rel="noopener">ios-tools</a>
+                    </h3>
+                    <span class="app-card-tag">iOS · iPadOS · macOS</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">A zero-dependency suite of five single-purpose personal Swift apps—Dashboard, Jiaobei, MacViewer, Notepad, and Photo Reviewer—built to replace bloated general-purpose utilities for everyday phone workflows.</span>
+                    <span class="lang-zh">零第三方依赖的五款单用途纯 Swift 个人小工具（Dashboard、Jiaobei、MacViewer、Notepad、Photo Reviewer），以轻巧专注的体验替代臃肿的日常手机应用。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/apps_dashboard_public">
+                <a class="app-card-media" href="https://github.com/chenruidong/apps_dashboard_public" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/apps-dashboard.png"
+                    alt="apps-dashboard status page listing local Mac web apps served over Tailscale with health indicators and LaunchAgent diagnostics"
+                    width="1280"
+                    height="1130"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/apps_dashboard_public" target="_blank" rel="noopener">apps-dashboard</a>
+                    </h3>
+                    <span class="app-card-tag">macOS · Tailscale</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">An owner-only status page listing every local web app a Mac serves over Tailscale with live health checks, LaunchAgent info, and git state—solving the headache of remembering ports and checking what is running.</span>
+                    <span class="lang-zh">仅限本机主访问的 Tailscale 局域网应用总览页，集中展示每款本地 Web 应用的健康状态、LaunchAgent 与 Git 信息，解决记不住端口和难查服务状态的烦恼。</span>
+                  </p>
+                </div>
+              </article>
+
+              <article class="app-card" data-app-repo="https://github.com/chenruidong/electrogui">
+                <a class="app-card-media" href="https://github.com/chenruidong/electrogui" target="_blank" rel="noopener">
+                  <img
+                    src="assets/images/apps/electrogui.png"
+                    alt="ElectroGUI icon and interactive spike raster and PSTH explorer preview for NWB electrophysiology sessions"
+                    width="1280"
+                    height="800"
+                    decoding="async"
+                  >
+                </a>
+                <div class="app-card-body">
+                  <div class="app-card-header">
+                    <h3>
+                      <a href="https://github.com/chenruidong/electrogui" target="_blank" rel="noopener">ElectroGUI</a>
+                    </h3>
+                    <span class="app-card-tag">Python · Web</span>
+                  </div>
+                  <p class="app-card-summary">
+                    <span class="lang-en">An interactive raster, PSTH, and neural population (PCA/ICA/FA/TDR) explorer for NWB electrophysiology sessions—eliminating slow, throwaway plotting scripts during neural data exploration.</span>
+                    <span class="lang-zh">面向 NWB 电生理数据的交互式脉冲栅格、PSTH 与群体降维（PCA/ICA/FA/TDR）浏览器，免去神经数据探索阶段反复编写一次性绘图脚本的繁琐。</span>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+
         <div class="view-panel" data-view="cv" aria-hidden="true">
           <section class="section cv-panel" id="cv">
             <div class="section-heading">
@@ -918,8 +1307,52 @@
         </div>
       </main>
       <footer class="site-footer">
-        <span class="lang-en">© 2026 Ruidong Chen. Theme inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</span>
-        <span class="lang-zh">© 2026 陈睿东。主题灵感来自 <a href="https://github.com/alshedivat/al-folio">al-folio</a>。</span>
+        <div class="footer-links" aria-label="Profile and social links">
+          <span class="social-link" aria-label="Email" title="ruidong at mit dot edu">
+            <img class="social-icon" src="assets/icons/links/email.svg" alt="" width="64" height="64" decoding="async">
+          </span>
+          <a class="social-link" href="https://github.com/chenruidong/" aria-label="GitHub" title="GitHub">
+            <img class="social-icon" src="assets/icons/links/github.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://x.com/ruidongchen" aria-label="X" title="X">
+            <img class="social-icon" src="assets/icons/links/x.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://bsky.app/profile/ruidong.bsky.social" aria-label="Bluesky" title="Bluesky">
+            <img class="social-icon" src="assets/icons/links/bsky.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/ruidong-chen-b5174733/" aria-label="LinkedIn" title="LinkedIn">
+            <img class="social-icon" src="assets/icons/links/linkedin.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://www.zhihu.com/people/mon1st" aria-label="Zhihu" title="Zhihu">
+            <img class="social-icon" src="assets/icons/links/zhihu_matched.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://www.xiaoyuzhoufm.com/podcast/6817c030601614cb6bbd0d6a" aria-label="Xiaoyuzhou" title="Xiaoyuzhou">
+            <img class="social-icon" src="assets/icons/links/xiaoyuzhou.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099" aria-label="Apple Podcasts" title="Apple Podcasts">
+            <img class="social-icon" src="assets/icons/links/apple podcast.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+          <a class="social-link" href="https://feed.xyzfm.space/f8hkmwvejlj8" aria-label="RSS" title="RSS">
+            <img class="social-icon" src="assets/icons/links/rss.svg" alt="" width="64" height="64" decoding="async">
+          </a>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-copyright">
+            <span class="lang-en">© 2026 Ruidong Chen. Theme inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</span>
+            <span class="lang-zh">© 2026 陈睿东。主题灵感来自 <a href="https://github.com/alshedivat/al-folio">al-folio</a>。</span>
+          </p>
+          <p class="footer-agent-links" aria-label="Machine-readable exports for agents">
+            <span class="lang-en">For agents:</span>
+            <span class="lang-zh">供 Agent 读取：</span>
+            <a href="llms.txt">llms.txt</a>
+            <span aria-hidden="true">·</span>
+            <a href="llms-full.txt">llms-full.txt</a>
+            <span aria-hidden="true">·</span>
+            <a href="site.json">site.json</a>
+            <span aria-hidden="true">·</span>
+            <a href="index.md">Markdown</a>
+          </p>
+        </div>
       </footer>
     </div>
 
@@ -942,6 +1375,11 @@
         var newsRoutes = {
           news: true
         };
+        var githubRoutes = {
+          github: true,
+          apps: true,
+          projects: true
+        };
         var researchRoutes = {
           "research-observation": "research-observation",
           "research-song-learning": "research-song-learning",
@@ -950,49 +1388,6 @@
         var cvRoutes = {
           cv: true
         };
-        var headerNav = document.querySelector(".site-nav");
-        var collapsibleHeaderIcons = Array.prototype.slice.call(
-          document.querySelectorAll(".header-links .social-link:not(.social-link--core)")
-        );
-        var iconFitRaf = 0;
-
-        function setIconCollapsed(icon, collapsed) {
-          icon.classList.toggle("is-collapsed", collapsed);
-          if (collapsed) {
-            icon.setAttribute("aria-hidden", "true");
-            icon.setAttribute("tabindex", "-1");
-            return;
-          }
-          icon.removeAttribute("aria-hidden");
-          icon.removeAttribute("tabindex");
-        }
-
-        function collapseHeaderIconsToFit() {
-          if (!headerNav || !collapsibleHeaderIcons.length) {
-            return;
-          }
-
-          collapsibleHeaderIcons.forEach(function (icon) {
-            setIconCollapsed(icon, false);
-          });
-
-          for (var index = collapsibleHeaderIcons.length - 1; index >= 0; index -= 1) {
-            if (headerNav.scrollWidth <= headerNav.clientWidth + 1) {
-              break;
-            }
-            setIconCollapsed(collapsibleHeaderIcons[index], true);
-          }
-        }
-
-        function requestHeaderIconFit() {
-          if (iconFitRaf) {
-            return;
-          }
-          iconFitRaf = window.requestAnimationFrame(function () {
-            iconFitRaf = 0;
-            collapseHeaderIconsToFit();
-          });
-        }
 
         function setLanguage(lang) {
           root.dataset.lang = lang;
@@ -1006,13 +1401,14 @@
           document.querySelectorAll("[data-lang-toggle]").forEach(function (button) {
             button.setAttribute("aria-pressed", String(button.dataset.langToggle === lang));
           });
-          requestHeaderIconFit();
         }
 
         function setActiveNav(route) {
           var navKey = route;
           if (newsRoutes[route]) {
             navKey = "news";
+          } else if (githubRoutes[route]) {
+            navKey = "github";
           } else if (researchRoutes[route]) {
             navKey = "research";
           } else if (cvRoutes[route]) {
@@ -1023,7 +1419,6 @@
           document.querySelectorAll("[data-nav-key]").forEach(function (link) {
             link.setAttribute("aria-current", link.dataset.navKey === navKey ? "page" : "false");
           });
-          requestHeaderIconFit();
         }
 
         function showView(view) {
@@ -1090,6 +1485,13 @@
             return;
           }
 
+          if (githubRoutes[route]) {
+            showView("github");
+            setActiveNav(route);
+            window.scrollTo(0, 0);
+            return;
+          }
+
           if (cvRoutes[route]) {
             showView("cv");
             setActiveNav(route);
@@ -1132,12 +1534,6 @@
         window.addEventListener("hashchange", function () {
           applyRoute(window.location.hash.replace(/^#/, ""));
         });
-        window.addEventListener("resize", function () {
-          requestHeaderIconFit();
-        });
-        window.addEventListener("load", function () {
-          requestHeaderIconFit();
-        });
 
         var saved = "en";
         try {
@@ -1146,7 +1542,6 @@
         }
         setLanguage(saved === "zh" ? "zh" : "en");
         applyRoute(window.location.hash.replace(/^#/, "") || "top");
-        requestHeaderIconFit();
       }());
     </script>
   </body>

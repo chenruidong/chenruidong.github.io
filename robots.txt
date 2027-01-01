@@ -1,0 +1,9 @@
+# AI agents and crawlers are welcome.
+# Concise Markdown index: https://ruidongchen.com/llms.txt
+# Full Markdown content:  https://ruidongchen.com/llms-full.txt
+# Structured JSON data:   https://ruidongchen.com/site.json
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ruidongchen.com/sitemap.xml
