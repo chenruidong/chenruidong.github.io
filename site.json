@@ -27,10 +27,6 @@
   },
   "links": [
     {
-      "label": "Email",
-      "value": "ruidong at mit dot edu"
-    },
-    {
       "label": "GitHub",
       "url": "https://github.com/chenruidong/"
     },
@@ -57,10 +53,6 @@
     {
       "label": "Apple Podcasts",
       "url": "https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099"
-    },
-    {
-      "label": "RSS",
-      "url": "https://feed.xyzfm.space/f8hkmwvejlj8"
     }
   ],
   "research": [

@@ -25,7 +25,6 @@ Primates like humans and monkeys adapt to new situations quickly. The secret is 
 
 ## Links
 
-- Email: ruidong at mit dot edu
 - [GitHub](https://github.com/chenruidong/)
 - [X](https://x.com/ruidongchen)
 - [Bluesky](https://bsky.app/profile/ruidong.bsky.social)
@@ -33,4 +32,3 @@ Primates like humans and monkeys adapt to new situations quickly. The secret is 
 - [Zhihu](https://www.zhihu.com/people/mon1st)
 - [Xiaoyuzhou](https://www.xiaoyuzhoufm.com/podcast/6817c030601614cb6bbd0d6a)
 - [Apple Podcasts](https://podcasts.apple.com/us/podcast/%E4%B8%A4%E5%9D%97%E9%92%B1/id1812355099)
-- [RSS](https://feed.xyzfm.space/f8hkmwvejlj8)
